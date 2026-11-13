@@ -220,12 +220,12 @@ try:
             if valid.size > 0:
                 distance = np.median(valid)
 
-                angle = (0.0246 * robot._get_raw('head_tilt')) - 134.64
+                angle = (0.0250 * robot._get_raw('head_tilt')) - 134.64
                 # Add the vertical angle from the optical center to the target pixel (above center = +)
                 angle += np.degrees(np.arctan((color_intrinsics.ppy - head_target) / color_intrinsics.fy))
                 height = distance * np.sin(np.deg2rad(angle)) + 1.016 #1.016 is the height of the camera
 
-                print(f"target height: {height * 3.28084:.2f}, ({height:.2f} Meters)")
+                print(f"target height: {height * 3.28084:.2f} Feet, ({height:.2f} Meters)")
 
                 #Distance to target
                 distance_to_front = distance * np.cos(np.deg2rad(angle))
