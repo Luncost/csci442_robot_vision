@@ -8,7 +8,11 @@ FLASK_HOST = '0.0.0.0'  # Listen on all interfaces
 FLASK_PORT = 8080       # Using 8080 since 5000 may be blocked by network
 
 # Maestro servo controller settings
-MAESTRO_PORT = '/dev/ttyACM0'  # Adjust based on your setup
+# Stable by-id paths (ttyACM numbers shift when devices are replugged)
+MAESTRO_PORT = '/dev/serial/by-id/usb-Pololu_Corporation_Pololu_Mini_Maestro_18-Channel_USB_Servo_Controller_00185040-if00'
+
+# Raspberry Pi Pico (wheel encoders) settings
+PICO_PORT = '/dev/serial/by-id/usb-MicroPython_Board_in_FS_mode_6ef8974397fb224b-if00'
 
 # Servo channel assignments (adjust to match your wiring)
 SERVO_CHANNELS = {
