@@ -23,6 +23,7 @@ def get_counts(ser):
 
 def main():
     with serial.Serial(PORT, 115200, timeout=1) as ser:
+        ser.write(b"RESET\n")
         time.sleep(0.1)
         ser.reset_input_buffer()  # discard banner / leftover output
 

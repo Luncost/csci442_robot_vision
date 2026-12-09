@@ -64,8 +64,8 @@ SERVO_LIMITS = {
         'center': 6000,
     },
     'head_pan': {
-        'min': 4000,
-        'max': 8000,
+        'min': 2000,
+        'max': 10000,
         'center': 6000,
     },
     'waist': {
