@@ -11,7 +11,7 @@ from pico_reader import get_counts
 os.environ["DISPLAY"] = ':0.0'
 
 x_goal_markers = [0, -42, -42, -42, 38, 38, 38, 0]
-y_goal_markers = [0, 10, 76, 168, 168, 106, 10, 0]
+y_goal_markers = [0, 10, 76, 168, 168, 106, 20, 0]
 
 pipeline = rs.pipeline()
 config = rs.config()
